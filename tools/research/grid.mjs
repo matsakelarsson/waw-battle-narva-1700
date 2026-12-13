@@ -3,6 +3,9 @@
 // and the way back from cells to polygons. Taken from the Vienna battle's
 // research/geometry.mjs and made to take any frame and cell size.
 //   const G = makeGrid({ w, s, e, n }, 40);   // 40 m cells
+//   writeWet(G, riverGrid, 'research/downloads', [bridgeLine]);   // the river for the checks, bridges dry
+import { writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { contours } from 'd3-contour';
 
 export function makeGrid(frame, CELL) {
@@ -97,5 +100,19 @@ export function makeGrid(frame, CELL) {
   const at = (g, [lon, lat]) => { const i = Math.floor(gx(lon)), j = Math.floor(gy(lat)); return i >= 0 && j >= 0 && i < NX && j < NY ? g[j * NX + i] : 0; };
   /** The centre of a cell, [lon, lat]. */
   const lonlat = (c) => { const i = c % NX, j = (c - i) / NX; return back([i + 0.5, j + 0.5]); };
-  return { CELL, NX, NY, kx, ky, gx, gy, back, grid, fill, stroke, flood, distance, simplify, ringArea, polygons, at, lonlat };
+  return { frame, CELL, NX, NY, kx, ky, gx, gy, back, grid, fill, stroke, flood, distance, simplify, ringArea, polygons, at, lonlat };
+}
+
+/**
+ * Writes `dir`/wet.json and wet.bin, the river that tools/check-tracks.mjs and
+ * tools/research/tracks.mjs test units against: grid `g` of grid maker `G`,
+ * with each line in `dry` (a bridge, a ford) cleared `half` cells either side,
+ * so a unit crossing it is not in the river.
+ */
+export function writeWet(G, g, dir, dry = [], half = 2) {
+  const wet = Uint8Array.from(g), clear = G.grid();
+  for (const line of dry) G.stroke(clear, line, half);
+  for (let c = 0; c < wet.length; c++) if (clear[c]) wet[c] = 0;
+  writeFileSync(join(dir, 'wet.json'), JSON.stringify({ frame: G.frame, cell: G.CELL, nx: G.NX, ny: G.NY }));
+  writeFileSync(join(dir, 'wet.bin'), wet);
 }

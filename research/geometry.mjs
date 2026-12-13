@@ -6,12 +6,13 @@
 // bridge to Kamperholm, Narva's bastions and Ivangorod, the roads, and the
 // modern works left out of the relief. Writes downloads/geometry.json:
 // { areas, features, excludes }, each a list of YAML flow lines for
-// assemble.mjs, and downloads/wet.json/.bin (the river). Needs downloads/
-// (fetch.sh).
+// tools/research/assemble.mjs, and downloads/wet.json/.bin (the river). Needs downloads/
+// (tools/research/fetch.sh).
 //   node research/geometry.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { makeGrid } from './grid.mjs';
+import { makeGrid, writeWet } from '../tools/research/grid.mjs';
+import { item, raw } from '../tools/research/features.mjs';
 
 const here = (f) => fileURLToPath(new URL(f, import.meta.url));
 const json = (f) => JSON.parse(readFileSync(here(f), 'utf8'));
@@ -110,7 +111,7 @@ for (const g of [woodG, marshG]) for (let c = 0; c < g.length; c++) if (riverG[c
 // ---- Ground areas, in drawing order.
 const ha = (g) => Math.round(g.reduce((a, b) => a + b, 0) * G.CELL * G.CELL / 1e4);
 for (const p of G.polygons(marshG, 0.5, 15)) areas.push(`      - { kind: marsh, polygons: ${poly(p)}, text: "Wet meadow and morass on the lowland below the klint, unfrozen under the snow: the king fell into it twice with his horse, the water to his neck.", source: "Lidar DTM-1 below 9 m; Adlerfeld 1742 I p. 35; Posse; Sperling (topography.md 2.8; chronology.md B13)", estimate: true, why: "Drawn as all the lowland below 9 m between the klint and the river; no source gives its outline" }`);
-for (const [name, aliases, at, r, sx, sy, text] of CAMPS) areas.push(`      - { kind: camp, name: ${q(name)}, label: ${q(name)}, aliases: ${q(aliases)}, polygons: [${flat(blob(at, r, 14, sx, sy))}], text: ${q(text + '.')}, source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }`);
+for (const [name, aliases, at, r, sx, sy, text] of CAMPS) areas.push(`      - ${item({ kind: 'camp', name, aliases, polygons: raw(`[${flat(blob(at, r, 14, sx, sy))}]`), text: text + '.', source: 'Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)', estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" })}`);
 for (const p of G.polygons(woodG, 1, 20)) areas.push(`      - { kind: woods, polygons: ${poly(p)}, text: "Pine and spruce wood: the Swedes came out of the wood west of Hermansberg in battle order.", source: "Ustrialov 1863 IV.1 p. 45 and n. 15 ('this wood no longer exists'); Adlerfeld 1742 I pp. 35-36; the 1911 plan (topography.md 2.6, 2.8)", estimate: true, why: "No outline survives; drawn from the 1911 plan's woods within about 500 m" }`);
 
 // ---- Features.
@@ -171,9 +172,5 @@ for (let c = 0; c < exG.length; c++) if (riverG[c] && G.lonlat(c)[1] >= DAM_LAT)
 for (const p of G.polygons(exG, 0.05, 15)) excludes.push(`      - { name: "Modern work", polygon: ${flat(p[0])}, source: "OpenStreetMap (ODbL): the reservoir and dams of 1955-56, the hydroelectric station and its canal, the Balti power station and its ash fields, railways and embankments, the main road, quarries, ponds, the sewage works, works and sports grounds (topography.md 4)" }`);
 
 writeFileSync(here('downloads/geometry.json'), JSON.stringify({ areas, features, excludes }));
-writeFileSync(here('downloads/wet.json'), JSON.stringify({ frame: FRAME, cell: G.CELL, nx: G.NX, ny: G.NY }));
-// The bridge is dry: units crossing it are not in the river (check.mjs, units.mjs).
-const wetG = Uint8Array.from(riverG), bridgeG = G.grid(); G.stroke(bridgeG, BRIDGE, 2);
-for (let c = 0; c < wetG.length; c++) if (bridgeG[c]) wetG[c] = 0;
-writeFileSync(here('downloads/wet.bin'), wetG);
+writeWet(G, riverG, here('downloads'), [BRIDGE]);   // the bridge dry: units crossing it are not in the river
 console.error(`river ${ha(riverG)} ha, marsh ${ha(marshG)} ha, woods ${ha(woodG)} ha, camps ${ha(campG)} ha; excludes ${excludes.length}; areas ${areas.length}, features ${features.length}`);

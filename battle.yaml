@@ -100,10 +100,10 @@ terrain:
       - { kind: marsh, polygons: [[[28.18605, 59.42195], [28.18675, 59.4225], [28.18675, 59.42304], [28.18517, 59.42494], [28.16277, 59.42485], [28.16506, 59.42403], [28.16577, 59.42421], [28.16683, 59.42385], [28.16929, 59.42385], [28.17176, 59.42349], [28.17247, 59.42313], [28.17317, 59.42313], [28.17459, 59.42241], [28.17494, 59.42277], [28.17564, 59.42259], [28.176, 59.42222], [28.17811, 59.42259], [28.17952, 59.42259], [28.17988, 59.42241], [28.18411, 59.42241], [28.18517, 59.42186], [28.18605, 59.42195]]], text: "Wet meadow and morass on the lowland below the klint, unfrozen under the snow: the king fell into it twice with his horse, the water to his neck.", source: "Lidar DTM-1 below 9 m; Adlerfeld 1742 I p. 35; Posse; Sperling (topography.md 2.8; chronology.md B13)", estimate: true, why: "Drawn as all the lowland below 9 m between the klint and the river; no source gives its outline" }
       - { kind: marsh, polygons: [[[28.19205, 59.42159], [28.19187, 59.42367], [28.19134, 59.4234], [28.19116, 59.42277], [28.18975, 59.42313], [28.18887, 59.42304], [28.18887, 59.42268], [28.19011, 59.42204], [28.19116, 59.42204], [28.19205, 59.42159]]], text: "Wet meadow and morass on the lowland below the klint, unfrozen under the snow: the king fell into it twice with his horse, the water to his neck.", source: "Lidar DTM-1 below 9 m; Adlerfeld 1742 I p. 35; Posse; Sperling (topography.md 2.8; chronology.md B13)", estimate: true, why: "Drawn as all the lowland below 9 m between the klint and the river; no source gives its outline" }
       - { kind: marsh, polygons: [[[28.19099, 59.397], [28.18376, 59.40089], [28.17494, 59.40306], [28.17176, 59.40486], [28.16929, 59.40559], [28.16859, 59.40559], [28.16312, 59.40839], [28.16295, 59.40939], [28.16612, 59.40776], [28.16771, 59.40785], [28.16771, 59.40857], [28.15818, 59.414], [28.164, 59.413], [28.16612, 59.41228], [28.17406, 59.40893], [28.17406, 59.40857], [28.17476, 59.40839], [28.17547, 59.40731], [28.17635, 59.40685], [28.17988, 59.40595], [28.18376, 59.40414], [28.18517, 59.40378], [28.18623, 59.40378], [28.18799, 59.40324], [28.1894, 59.40324], [28.19187, 59.40233], [28.19205, 59.40459], [28.19134, 59.40514], [28.19205, 59.40514], [28.19205, 59.40586], [28.19116, 59.40631], [28.19011, 59.40631], [28.18958, 59.40658], [28.18958, 59.40712], [28.19134, 59.40767], [28.19046, 59.4083], [28.1894, 59.40776], [28.18834, 59.40776], [28.18817, 59.40839], [28.18887, 59.40875], [28.18781, 59.40911], [28.18834, 59.40939], [28.18887, 59.40929], [28.18887, 59.4102], [28.18993, 59.41074], [28.19063, 59.41165], [28.19116, 59.41137], [28.19205, 59.41165], [28.19205, 59.41363], [28.19116, 59.41391], [28.19081, 59.41354], [28.19046, 59.41391], [28.1894, 59.41409], [28.18834, 59.41373], [28.18711, 59.41436], [28.18975, 59.41517], [28.19205, 59.41472], [28.19187, 59.41608], [28.19152, 59.4159], [28.19116, 59.41608], [28.18746, 59.41599], [28.18834, 59.41662], [28.18905, 59.41644], [28.19011, 59.41662], [28.19205, 59.41653], [28.19205, 59.41906], [28.19116, 59.41915], [28.19028, 59.41978], [28.19205, 59.41996], [28.19169, 59.42087], [28.19011, 59.42078], [28.1894, 59.42024], [28.18869, 59.42024], [28.18799, 59.41987], [28.18675, 59.41996], [28.18658, 59.4206], [28.18587, 59.42005], [28.18534, 59.42014], [28.18552, 59.4206], [28.18446, 59.4206], [28.18411, 59.42005], [28.18235, 59.42005], [28.18164, 59.42078], [28.18146, 59.41924], [28.18235, 59.41915], [28.1827, 59.41933], [28.18287, 59.41888], [28.18093, 59.41861], [28.18041, 59.41906], [28.18023, 59.41987], [28.17811, 59.41987], [28.17776, 59.41969], [28.1767, 59.42024], [28.176, 59.41987], [28.17494, 59.42024], [28.17388, 59.41987], [28.17247, 59.42096], [28.17212, 59.42042], [28.17106, 59.42078], [28.17053, 59.42033], [28.17088, 59.41978], [28.17053, 59.41942], [28.17088, 59.41924], [28.17071, 59.41825], [28.16982, 59.41834], [28.17053, 59.41852], [28.17, 59.4206], [28.16947, 59.42033], [28.16982, 59.41996], [28.16877, 59.41978], [28.16982, 59.41906], [28.16859, 59.41861], [28.16735, 59.41888], [28.16735, 59.41942], [28.16647, 59.42005], [28.16541, 59.41987], [28.16489, 59.4196], [28.16506, 59.41933], [28.164, 59.41969], [28.16383, 59.41942], [28.16559, 59.41852], [28.16506, 59.41825], [28.16436, 59.41861], [28.164, 59.41843], [28.16347, 59.4187], [28.164, 59.41897], [28.16259, 59.41897], [28.16259, 59.41861], [28.16153, 59.41879], [28.15942, 59.42024], [28.15624, 59.42096], [28.15536, 59.42141], [28.15501, 59.42213], [28.1543, 59.42231], [28.15395, 59.42286], [28.15042, 59.4243], [28.15025, 59.42494], [28.14531, 59.42494], [28.14513, 59.42177], [28.14831, 59.42033], [28.15078, 59.41816], [28.14919, 59.41843], [28.14566, 59.41987], [28.14513, 59.41978], [28.14513, 59.41852], [28.14848, 59.41734], [28.15713, 59.41273], [28.15554, 59.41282], [28.15377, 59.41336], [28.15236, 59.41336], [28.15025, 59.41409], [28.14848, 59.41427], [28.14513, 59.41526], [28.14513, 59.40134], [28.14637, 59.40143], [28.14884, 59.40089], [28.15236, 59.40071], [28.15272, 59.40052], [28.15413, 59.40052], [28.15519, 59.40089], [28.15589, 59.40052], [28.15836, 59.40052], [28.15942, 59.40016], [28.16083, 59.40034], [28.16118, 59.40071], [28.16224, 59.40052], [28.16259, 59.40089], [28.16365, 59.40089], [28.16453, 59.40025], [28.16418, 59.40007], [28.16436, 59.39962], [28.16524, 59.40043], [28.16559, 59.40134], [28.16418, 59.40206], [28.16383, 59.40297], [28.16471, 59.40342], [28.16647, 59.4036], [28.16859, 59.40414], [28.17265, 59.40242], [28.17035, 59.40125], [28.16894, 59.40125], [28.16859, 59.40143], [28.16841, 59.40116], [28.17071, 59.40034], [28.17459, 59.39835], [28.176, 59.39926], [28.17653, 59.39899], [28.17617, 59.39863], [28.17758, 59.39826], [28.17776, 59.39781], [28.17917, 59.39781], [28.17988, 59.39817], [28.18058, 59.39781], [28.18111, 59.3979], [28.18093, 59.39763], [28.18199, 59.39799], [28.18199, 59.39763], [28.18411, 59.39763], [28.18446, 59.39745], [28.18587, 59.39763], [28.18623, 59.39727], [28.18693, 59.39727], [28.18711, 59.39772], [28.18675, 59.3979], [28.18728, 59.39799], [28.18834, 59.39727], [28.1894, 59.39745], [28.19011, 59.39691], [28.19099, 59.397]], [[28.18305, 59.41951], [28.18235, 59.41951], [28.18217, 59.41978], [28.18305, 59.41987], [28.18305, 59.41951]], [[28.18834, 59.41897], [28.18746, 59.41942], [28.18799, 59.41969], [28.18975, 59.41987], [28.18993, 59.4196], [28.18834, 59.41897]], [[28.17212, 59.41825], [28.17141, 59.41825], [28.17123, 59.41852], [28.17212, 59.41861], [28.17212, 59.41825]], [[28.17705, 59.41825], [28.17617, 59.41834], [28.1767, 59.41879], [28.17705, 59.41825]], [[28.16718, 59.41752], [28.16594, 59.41797], [28.16718, 59.41788], [28.16718, 59.41752]], [[28.16965, 59.41644], [28.16912, 59.41671], [28.16929, 59.41716], [28.16982, 59.41707], [28.16965, 59.41644]], [[28.18023, 59.41553], [28.17935, 59.4158], [28.18023, 59.41644], [28.18076, 59.41617], [28.18076, 59.4158], [28.18023, 59.41553]], [[28.18058, 59.413], [28.17705, 59.41336], [28.17617, 59.41418], [28.17776, 59.41463], [28.17847, 59.41427], [28.17917, 59.41481], [28.18093, 59.41463], [28.18146, 59.41436], [28.18076, 59.41382], [28.18146, 59.41327], [28.18058, 59.413]], [[28.18517, 59.413], [28.18429, 59.41363], [28.18393, 59.41436], [28.18252, 59.41508], [28.18182, 59.41599], [28.18305, 59.41644], [28.18376, 59.41644], [28.18358, 59.41599], [28.18411, 59.41553], [28.18623, 59.41662], [28.18711, 59.41617], [28.18658, 59.41571], [28.1857, 59.41562], [28.1857, 59.41508], [28.18499, 59.41436], [28.18534, 59.41418], [28.18499, 59.414], [28.18534, 59.41363], [28.18517, 59.413]], [[28.18869, 59.41264], [28.18834, 59.413], [28.18781, 59.41291], [28.18799, 59.41318], [28.19046, 59.41336], [28.19134, 59.41309], [28.18869, 59.41264]], [[28.18481, 59.39854], [28.18411, 59.39854], [28.18393, 59.39881], [28.18481, 59.39872], [28.18481, 59.39854]]], text: "Wet meadow and morass on the lowland below the klint, unfrozen under the snow: the king fell into it twice with his horse, the water to his neck.", source: "Lidar DTM-1 below 9 m; Adlerfeld 1742 I p. 35; Posse; Sperling (topography.md 2.8; chronology.md B13)", estimate: true, why: "Drawn as all the lowland below 9 m between the klint and the river; no source gives its outline" }
-      - { kind: camp, name: "Golovin's camp", label: "Golovin's camp", aliases: ["Golovin's quarter"], polygons: [[[28.17655, 59.396], [28.1745, 59.39767], [28.17322, 59.39911], [28.17118, 59.39996], [28.1686, 59.40071], [28.16605, 59.39981], [28.16522, 59.39777], [28.16563, 59.396], [28.16572, 59.39441], [28.16663, 59.39275], [28.16858, 59.39122], [28.17098, 59.39271], [28.17352, 59.3926], [28.17436, 59.39438], [28.17655, 59.396]]], text: "Golovin's division of new regiments, the right of the army, between the lines on the plateau above the klint.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
-      - { kind: camp, name: "Trubetskoy's camp", label: "Trubetskoy's camp", aliases: ["Trubetskoy's quarter","Trubetskoy's division"], polygons: [[[28.17602, 59.3812], [28.17455, 59.38221], [28.17435, 59.38362], [28.17266, 59.38357], [28.17126, 59.38387], [28.17006, 59.3832], [28.16904, 59.38237], [28.16901, 59.3812], [28.16905, 59.38004], [28.17018, 59.37932], [28.1711, 59.37797], [28.17279, 59.37835], [28.17427, 59.37886], [28.17487, 59.38006], [28.17602, 59.3812]]], text: "Prince Trubetskoy's Novgorod division behind the central fort: earth huts and wooden houses (Hallart's Nr. 4).", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
-      - { kind: camp, name: "Weide's camp", label: "Weide's camp", aliases: ["Weide's quarter","Weide's division"], polygons: [[[28.18895, 59.369], [28.188, 59.36962], [28.18648, 59.37012], [28.18458, 59.37077], [28.18127, 59.37094], [28.17845, 59.37046], [28.17752, 59.36968], [28.17682, 59.369], [28.17643, 59.36819], [28.17812, 59.36743], [28.18148, 59.3673], [28.18422, 59.36763], [28.18779, 59.36746], [28.18806, 59.36838], [28.18895, 59.369]]], text: "Weide's division, the left of the army, behind the line toward Joala.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
-      - { kind: camp, name: "Huts by the bridge", label: "Huts by the bridge", aliases: ["the wagon fort","the wagenburg","the huts"], polygons: [[[28.1724, 59.4025], [28.17107, 59.40307], [28.17018, 59.40361], [28.16863, 59.40413], [28.16669, 59.40367], [28.16516, 59.40347], [28.16388, 59.40308], [28.16406, 59.4025], [28.16424, 59.40198], [28.16528, 59.40158], [28.16636, 59.40086], [28.1683, 59.40134], [28.17035, 59.40132], [28.17169, 59.40183], [28.1724, 59.4025]]], text: "Houses and barracks of the right wing and the artillery park on the lowland by the bridge, where the Guards made their wagon fort.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
+      - { kind: "camp", name: "Golovin's camp", label: "Golovin's camp", aliases: ["Golovin's quarter"], polygons: [[[28.17655, 59.396], [28.1745, 59.39767], [28.17322, 59.39911], [28.17118, 59.39996], [28.1686, 59.40071], [28.16605, 59.39981], [28.16522, 59.39777], [28.16563, 59.396], [28.16572, 59.39441], [28.16663, 59.39275], [28.16858, 59.39122], [28.17098, 59.39271], [28.17352, 59.3926], [28.17436, 59.39438], [28.17655, 59.396]]], text: "Golovin's division of new regiments, the right of the army, between the lines on the plateau above the klint.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
+      - { kind: "camp", name: "Trubetskoy's camp", label: "Trubetskoy's camp", aliases: ["Trubetskoy's quarter","Trubetskoy's division"], polygons: [[[28.17602, 59.3812], [28.17455, 59.38221], [28.17435, 59.38362], [28.17266, 59.38357], [28.17126, 59.38387], [28.17006, 59.3832], [28.16904, 59.38237], [28.16901, 59.3812], [28.16905, 59.38004], [28.17018, 59.37932], [28.1711, 59.37797], [28.17279, 59.37835], [28.17427, 59.37886], [28.17487, 59.38006], [28.17602, 59.3812]]], text: "Prince Trubetskoy's Novgorod division behind the central fort: earth huts and wooden houses (Hallart's Nr. 4).", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
+      - { kind: "camp", name: "Weide's camp", label: "Weide's camp", aliases: ["Weide's quarter","Weide's division"], polygons: [[[28.18895, 59.369], [28.188, 59.36962], [28.18648, 59.37012], [28.18458, 59.37077], [28.18127, 59.37094], [28.17845, 59.37046], [28.17752, 59.36968], [28.17682, 59.369], [28.17643, 59.36819], [28.17812, 59.36743], [28.18148, 59.3673], [28.18422, 59.36763], [28.18779, 59.36746], [28.18806, 59.36838], [28.18895, 59.369]]], text: "Weide's division, the left of the army, behind the line toward Joala.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
+      - { kind: "camp", name: "Huts by the bridge", label: "Huts by the bridge", aliases: ["the wagon fort","the wagenburg","the huts"], polygons: [[[28.1724, 59.4025], [28.17107, 59.40307], [28.17018, 59.40361], [28.16863, 59.40413], [28.16669, 59.40367], [28.16516, 59.40347], [28.16388, 59.40308], [28.16406, 59.4025], [28.16424, 59.40198], [28.16528, 59.40158], [28.16636, 59.40086], [28.1683, 59.40134], [28.17035, 59.40132], [28.17169, 59.40183], [28.1724, 59.4025]]], text: "Houses and barracks of the right wing and the artillery park on the lowland by the bridge, where the Guards made their wagon fort.", source: "Ustrialov 1863 IV.1 p. 18; ru Wikipedia; the 1911 plan, fitted (topography.md 2.5)", estimate: true, why: "Where the camp stood between the lines is known only roughly; drawn round the plan's quarter" }
       - { kind: woods, polygons: [[[28.12996, 59.40206], [28.13296, 59.40324], [28.13984, 59.40495], [28.14019, 59.40712], [28.1416, 59.40803], [28.14125, 59.4102], [28.14196, 59.4111], [28.14055, 59.41165], [28.14019, 59.41291], [28.13825, 59.41336], [28.13684, 59.41445], [28.13455, 59.41526], [28.13261, 59.41716], [28.13049, 59.41752], [28.12661, 59.41698], [28.11815, 59.41807], [28.11832, 59.4158], [28.11656, 59.414], [28.11727, 59.41255], [28.1155, 59.41074], [28.1155, 59.40803], [28.1148, 59.40712], [28.11515, 59.40586], [28.11674, 59.40505], [28.11921, 59.40523], [28.12203, 59.40378], [28.12414, 59.40378], [28.12802, 59.40233], [28.12996, 59.40206]]], text: "Pine and spruce wood: the Swedes came out of the wood west of Hermansberg in battle order.", source: "Ustrialov 1863 IV.1 p. 45 and n. 15 ('this wood no longer exists'); Adlerfeld 1742 I pp. 35-36; the 1911 plan (topography.md 2.6, 2.8)", estimate: true, why: "No outline survives; drawn from the 1911 plan's woods within about 500 m" }
       - { kind: woods, polygons: [[[28.14831, 59.35414], [28.14901, 59.35486], [28.15131, 59.35568], [28.15519, 59.35803], [28.15748, 59.35848], [28.15995, 59.36011], [28.15818, 59.36192], [28.15854, 59.36318], [28.15677, 59.36427], [28.15677, 59.36517], [28.15589, 59.36599], [28.15307, 59.36617], [28.15025, 59.36761], [28.14566, 59.36779], [28.14319, 59.3687], [28.14178, 59.36888], [28.13614, 59.36635], [28.13508, 59.36599], [28.13261, 59.3658], [28.13102, 59.36499], [28.13067, 59.36354], [28.13138, 59.36264], [28.12996, 59.36101], [28.12996, 59.35595], [28.1319, 59.35532], [28.13437, 59.35586], [28.13578, 59.35514], [28.1379, 59.35477], [28.14002, 59.35514], [28.1439, 59.35423], [28.14637, 59.35441], [28.14743, 59.35405], [28.14831, 59.35414]]], text: "Pine and spruce wood: the Swedes came out of the wood west of Hermansberg in battle order.", source: "Ustrialov 1863 IV.1 p. 45 and n. 15 ('this wood no longer exists'); Adlerfeld 1742 I pp. 35-36; the 1911 plan (topography.md 2.6, 2.8)", estimate: true, why: "No outline survives; drawn from the 1911 plan's woods within about 500 m" }
       - { kind: woods, polygons: [[[28.07423, 59.34962], [28.07617, 59.35043], [28.07864, 59.34971], [28.08041, 59.34971], [28.08217, 59.35025], [28.08499, 59.34989], [28.08711, 59.34989], [28.08817, 59.35025], [28.0991, 59.35025], [28.10086, 59.34971], [28.1051, 59.35007], [28.10721, 59.3517], [28.10951, 59.35215], [28.10986, 59.35324], [28.11162, 59.35396], [28.11198, 59.35486], [28.11392, 59.35586], [28.11533, 59.35604], [28.11621, 59.35649], [28.11656, 59.35722], [28.11797, 59.35794], [28.11762, 59.35902], [28.11974, 59.36156], [28.12009, 59.36391], [28.1222, 59.36553], [28.12185, 59.36716], [28.12291, 59.36788], [28.12291, 59.36843], [28.12185, 59.37042], [28.11868, 59.37403], [28.1178, 59.37448], [28.11568, 59.37467], [28.11356, 59.37557], [28.10933, 59.37629], [28.10651, 59.3781], [28.10298, 59.37882], [28.0984, 59.38099], [28.09628, 59.38099], [28.0954, 59.38181], [28.09381, 59.38244], [28.08393, 59.38262], [28.08076, 59.38353], [28.07229, 59.38407], [28.07176, 59.38344], [28.07212, 59.37928], [28.07141, 59.37855], [28.07282, 59.37747], [28.07212, 59.37675], [28.07212, 59.37005], [28.07282, 59.36861], [28.07176, 59.36752], [28.07247, 59.36644], [28.07141, 59.36535], [28.07212, 59.36463], [28.07176, 59.36083], [28.07282, 59.35884], [28.07141, 59.35776], [28.07247, 59.35667], [28.07141, 59.35559], [28.07141, 59.35197], [28.07282, 59.35125], [28.07212, 59.34998], [28.07423, 59.34962]]], text: "Pine and spruce wood: the Swedes came out of the wood west of Hermansberg in battle order.", source: "Ustrialov 1863 IV.1 p. 45 and n. 15 ('this wood no longer exists'); Adlerfeld 1742 I pp. 35-36; the 1911 plan (topography.md 2.6, 2.8)", estimate: true, why: "No outline survives; drawn from the 1911 plan's woods within about 500 m" }
@@ -1685,7 +1685,8 @@ people:
       - { t: "1700-11-30T14:30", kind: wounded, text: "Wounded and taken (Ustrialov).", at: [28.19441, 59.36202] }
 
 moments:
-  - t: 1700-11-30T10:30
+  # Each moment names the notes it is written from (research/notes/: chronology.md B12, forces.md 6, …).
+  - t: 1700-11-30T10:30   # chronology A1-A7, B3; forces 2.1-2.2; time-of-day 4
     title: Out of the wood
     view: { center: [28.1450, 59.3830], size_km: [7.4, 6] }
     body:
@@ -1695,114 +1696,114 @@ moments:
       - [Swedes, "about 10,500 (sv Wikipedia), of whom 8,430 with 37 guns the evening before by Ustrialov's count; 21 battalions of foot and 47 companies and squadrons of horse"]
       - [Russians, "barely 24,000 foot and dismounted dragoons on the lines (Hallart), some 4,000 in the siege works and 5,000 levy horse; the General Staff's 33,000 counts those who reached Novgorod afterwards"]
       - [Sun, "rose 08:29, sets 15:10 (local mean time)"]
-  - t: 1700-11-30T11:00
+  - t: 1700-11-30T11:00   # chronology B3, B4
     title: With God's help
     view: { center: [28.1520, 59.3850], size_km: [4.5, 4] }
     body:
       - "The Swedes draw up on Hermansberg, a long low ridge running up to the centre of the Russian line, about a kilometre from the rampart. As soon as the king sees the town's tower and the lines he resolves to attack at once. Knut Leijonhufvud carries the field word round the army: \"Med Guds hjälp\", with God's help."
       - "From the great battery in the central fort Croÿ sees first a few horsemen, then the infantry; three heavy guns fire the alarm, drums beat along the line and the colours are set on the parapet. The Swedish guns, 21 under Siöblad on a rise before the left and 16 under Appelman on Hermansberg, open fire at about eleven; the Russians answer \"but without effect\" (Sperling)."
-  - t: 1700-11-30T11:40
+  - t: 1700-11-30T11:40   # chronology B2, B4
     title: A thin line
     view: { center: [28.1720, 59.3800], size_km: [5, 5] }
     body:
       - "Croÿ, who had ridden the whole line to the water, hurries back from the left wing at the sound of the guns. The army stands to arms on a rampart over a German mile long, \"only two or three men deep, with no second line nor reserve\", worn out by sleet and hunger (Hallart)."
       - "Seeing so few Swedes, Croÿ takes them for the vanguard of a larger army behind the hill. Sheremetev, by the later accounts, urges leaving a blockade and leading the army out to fight in the open; the council refuses."
-  - t: 1700-11-30T13:00
+  - t: 1700-11-30T13:00   # chronology B5, B6
     title: Fascines
     view: { center: [28.1520, 59.3850], size_km: [4.5, 4] }
     body:
       - "By one o'clock the Swedes have formed for the attack: the infantry in the centre in assault columns, the horse on the wings. The men gather fascines to throw into the ditch. Cossacks bring in a Swedish dragoon caught in the bushes, who tells Croÿ's staff the king has 16 regiments of foot; the Swedes seem to draw back, and the Russians learn too late that it was only to fetch fascines (Hallart)."
       - "The plan is Rehnskiöld's. On the right, General Vellingk is to break in south of the central fort with the Guard at the head under Major General Posse. On the left, Rehnskiöld sends two columns under Major General Maidel at the high work north of the fort, and Colonel Stenbock farther north to cut the way to the bridge. The king rides with the left."
-  - t: 1700-11-30T14:00
+  - t: 1700-11-30T14:00   # chronology B7; time-of-day 5
     title: Two rockets
     view: { center: [28.1580, 59.3850], size_km: [4, 4] }
     body:
       - "At two o'clock two rockets go up. \"The weather, which had continued hitherto serene, was all of a sudden over-cast with a thick cloud, which discharged itself in a storm of hail and snow full in the face of the enemy\" (Adlerfeld). The wind is from the west, at the Swedes' backs; the Russians can see no more than twenty or thirty paces."
       - "Under its cover the Swedish infantry goes forward \"in full order\" and falls on the centre of the Russian line in two places."
-  - t: 1700-11-30T14:12
+  - t: 1700-11-30T14:12   # chronology B8, B10
     title: Two Lord's Prayers
     view: { center: [28.1660, 59.3870], size_km: [3, 3.6] }
     body:
       - "Fascines go into the ditch, nine feet wide and six deep, with water to a man's waist; the Swedes climb the rampart over the chevaux-de-frise. As they reach it \"it suddenly grew light again\", and \"in the time of two Lord's Prayers\" they drive the Russians out of the entrenchment (Hallart). Posse's Guard is in on the right long before the left wing."
       - "The streltsy and Trubetskoy's regiments give way first. \"The Germans have betrayed us!\" runs through the Russian ranks, and men turn on their foreign officers. Major Korret of Gordon's regiment retakes a redoubt with twenty men and turns its guns on the Swedish flank, but is driven back."
-  - t: 1700-11-30T14:30
+  - t: 1700-11-30T14:30   # chronology B9, B10; forces 6.2
     title: The horse flees
     view: { center: [28.1900, 59.3640], size_km: [3, 2.6] }
     body:
       - "At the first news of the break-in, Sheremetev's 5,000 levy horse at the south end of the line take flight without fighting. By Peter's Journal and Hallart they swim the Narva 500 or 600 paces above the falls, where the river is very fast, and more than 1,000 drown. By Sheremetev's own reports they rode south along the bank and crossed by a bridge."
       - "On the Russian left, Weide's division is thrown into confusion at one end, rallies with its back to the river, and beats off the Swedish right. Weide himself is gravely wounded, a bullet in the side."
-  - t: 1700-11-30T14:45
+  - t: 1700-11-30T14:45   # chronology B10-B12
     title: The bridge breaks
     view: { center: [28.1650, 59.4000], size_km: [2.6, 2.2] }
     body:
       - "The Swedish left drives the Russian right along the entrenchment toward the river. Golovin's new regiments run for the floating bridge to Kamperholm, their only way back over the river, and it breaks under the crowd: many drown, men and baggage, and others try to get away in boats."
       - "Vellingk, seeing the left doing better, turns his Guard north against the Russian right as well, while his other battalions go south against Weide. The king takes the left wing's dragoons outside the lines to catch those who try to get away, and rides in with his drabants to the river."
-  - t: 1700-11-30T15:05
+  - t: 1700-11-30T15:05   # chronology B13; time-of-day 4
     title: The wagon fort
     view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
     body:
       - "By the river the Preobrazhensky and Semyonovsky Guards hold. Among the huts and barracks of the right wing they make a fort of chevaux-de-frise and the wagons of the artillery park, and fire without stopping. The broken regiments crowd in behind them."
       - "The sun sets at ten past three. The fight for the wagon fort goes on into the dusk."
-  - t: 1700-11-30T15:30
+  - t: 1700-11-30T15:30   # chronology B11, B13; people
     title: In the morass
     view: { center: [28.1650, 59.3990], size_km: [1.6, 1.3] }
     body:
       - "Riding for the wagon fort with a handful of men, the king loses Knut Leijonhufvud and four drabants, shot beside him. Trying to cross a deep ditch he falls in with his stablemaster Axel Hård, the water to his neck; Hård calls in Finnish to two soldiers, who pull them out. The king has lost his sword and one boot (Sperling; Posse)."
       - "Major General Ribbing has been shot dead with the cavalry reserve; Rehnskiöld, Maidel and Stenbock are wounded."
-  - t: 1700-11-30T16:00
+  - t: 1700-11-30T16:00   # chronology B14
     title: Croÿ gives up his sword
     view: { center: [28.1590, 59.4060], size_km: [2, 1.6] }
     body:
       - "Croÿ and Hallart cannot make the right wing stand: no officer can gather twenty men, there is not a drummer to beat the chamade, and the foreign officers fear their own soldiers more than the Swedes. Croÿ, Hallart, Langen and Colonel Blumberg of the Preobrazhensky ride out of the entrenchment along the Narva by a marshy path into the Swedes' rear, and give themselves up on parole to Colonel Stenbock (Hallart; Journal)."
       - "Josias Cederhielm, with three or four men, takes Hallart's sword. Swedish witnesses put it toward evening, sv Wikipedia at five; the Journal tells it before the fighting at the wagon fort."
-  - t: 1700-11-30T16:50
+  - t: 1700-11-30T16:50   # chronology B15; time-of-day 4
     title: Dark
     view: { center: [28.1620, 59.3870], size_km: [4.5, 4.5] }
     body:
       - "Civil dusk ends at two minutes past four, and the fighting dies down in the dark. The Swedes stand in disorder between the lines: the Guard and the Dalecarlians fire on each other, Finns drunk on Russian brandy fire on their own until midnight (Hallart), and many of the wounded die of the hard frost in the night."
       - "Two Russian bodies still stand: the right wing in its wagon fort by the bridge, and Weide's division, about 11,000 men, by Joala. Together they are more than the whole Swedish army."
-  - t: 1700-11-30T18:00
+  - t: 1700-11-30T18:00   # chronology B16
     title: A parley
     view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
     body:
       - "At six a Russian lieutenant-colonel comes out of the wagon fort to ask for terms. A Russian general goes to the king; the first terms are refused (Posse; Sperling)."
-  - t: 1700-11-30T20:00
+  - t: 1700-11-30T20:00   # chronology B17; time-of-day 4
     title: Kozlovsky
     view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
     body:
       - "Prince Dolgorukov, who has taken command in the wagon fort, sends Prince Kozlovsky to the Swedes; he is killed on the way. Major General Buturlin goes next. The waning moon rises at ten to eight."
       - "The king tells Buturlin: \"Your artillery is already behind our backs\" (Journal)."
-  - t: 1700-11-30T21:00
+  - t: 1700-11-30T21:00   # chronology B17
     title: Free passage
     view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
     body:
       - "The terms: the Russian right wing may march off over the river with its arms, leaving the artillery. Hallart and Peter's Journal add its colours; Adlerfeld and other Swedish writers say the colours were given up. Dolgorukov, Prince Alexander of Imereti and General Golovin go to the king, and are kept."
-  - t: 1700-11-30T23:20
+  - t: 1700-11-30T23:20   # chronology B18
     title: Posse at the bridge
     view: { center: [28.1660, 59.4030], size_km: [1.6, 1.3] }
     body:
       - "Major General Posse takes over the Russian posts with two battalions of the Guard. At about eleven the Russians set to mending the bridge, broken in the evening. The Swedish wounded, sent toward the town, are fired on by Russian posts that have not heard of the agreement, and go in again unhindered once word reaches them (Sperling)."
-  - t: 1700-12-01T02:00
+  - t: 1700-12-01T02:00   # chronology B19
     title: Weide's letter
     view: { center: [28.1880, 59.3690], size_km: [2.4, 2] }
     body:
       - "Cut off by Joala, Weide hears from Buturlin of the right wing's terms and writes in his own hand to Vellingk: \"Separated from the army, we are ready to fight to the last drop of blood; but we can make a treaty, and if the terms are generous, I agree\" (Ustrialov). sv Wikipedia puts the letter at about two in the night; the Swedish witnesses at break of day."
-  - t: 1700-12-01T04:00
+  - t: 1700-12-01T04:00   # chronology B20
     title: Over the bridge
     view: { center: [28.1660, 59.4040], size_km: [1.6, 1.3] }
     body:
       - "The bridge is ready. The Preobrazhensky and Semyonovsky lead the right wing over it with their arms, Posse's Guard holding the bridgehead, and go off by Kamperholm toward the road home. Buturlin and the generals stay behind as prisoners."
-  - t: 1700-12-01T07:30
+  - t: 1700-12-01T07:30   # chronology B19
     title: At discretion
     view: { center: [28.1880, 59.3690], size_km: [2.4, 2] }
     body:
       - "As dawn breaks Weide's adjutant comes with a drum and a letter to submit at discretion. The king lets the division go home, but without its arms (Adlerfeld; Wrede)."
-  - t: 1700-12-01T08:30
+  - t: 1700-12-01T08:30   # chronology B21; time-of-day 4
     title: Past the king
     view: { center: [28.1700, 59.3850], size_km: [4.5, 4.5] }
     body:
       - "The sun rises. Weide's men file past the king bareheaded, without arms or colours, toward the bridge; the Swedish soldiers plunder them as they go. The Russians later held that the Swedes broke the terms by disarming them and keeping the generals; the Swedes, that only those in the wagon fort had been promised their arms."
-  - t: 1700-12-01T11:00
+  - t: 1700-12-01T11:00   # chronology B22; forces 6
     title: Into Narva
     view: { center: [28.1900, 59.3820], size_km: [3.4, 2.8] }
     body:

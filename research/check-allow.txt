@@ -1,0 +1,4 @@
+# Findings of tools/check-tracks.mjs this battle means (one per line, as printed after "allow:").
+close se-dal-stenbock × ru-hq  # 16:00: Croÿ, Hallart, Langen and Blumberg give themselves up to Stenbock (chronology B14)
+river ru-gosudarev             # 14:40-14:56: Sheremetev's horse swims the Narva above the falls (Journal; Hallart)
+river ru-smolensk              # the same
