@@ -1,0 +1,212 @@
+id: narva-1700
+name: Battle of Narva
+war: great-northern-war
+step: 1
+start: 1700-11-30T10:30
+end: 1700-12-01T12:00
+view:
+  center: [28.1650, 59.3830]
+  size_km: [7.4, 7.4]
+sides:
+  - { id: se, name: Swedes, ink: blue, polities: [sweden] }
+  - { id: ru, name: Russians, ink: purple, polities: [russia] }
+terrain:
+  relief:
+    base_smoothing_m: 40
+    exaggeration: 2
+    contour_interval_m: 2.5
+    resolution_m: 10
+    margin: [0.2, 0.2]
+    elevation:
+      grid: research/downloads/topo-dtm
+      source: "Estonian lidar DTM-1 (Maa- ja Ruumiamet), averaged to 5 m, on the west bank and the river; GEDTM30 v1.2 (OpenLandMap; Ho, Hengl et al. 2025, CC BY 4.0) on the east bank, matched at the seam (research/dem.mjs)"
+    exclude:
+@@EXCLUDES@@
+  ground:
+    default: { kind: fallow, text: "Open fields, fallow and trodden pasture, laid waste by ten weeks of siege: wet and half frozen after days of cold rain, with fresh snow from the squall at the attack. Firm enough for foot, heavy for guns.", source: "sv and et Wikipedia; Posse; Sperling (topography.md 5; time-of-day.md 5)", estimate: true, why: "No source describes the ground cover; drawn from the season and the siege" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+moments:
+  - t: 1700-11-30T10:30
+    title: Out of the wood
+    view: { center: [28.1450, 59.3830], size_km: [7.4, 6] }
+    body:
+      - "Tuesday 30 November 1700 (19 November by the Russian calendar, 20 November by the Swedish). Since September a Russian army has besieged Narva, the Swedish fortress on the river that divides Estonia from Ingria. Peter I's men have dug a line of circumvallation more than seven versts long, from Vepsküla below the town to Joala at the falls above it, but their bombardment has run short of powder."
+      - "Charles XII, eighteen years old, has shipped an army over the Baltic to Pernau and marched it from Wesenberg through days of cold rain, past Sheremetev's horse at the Pyhäjõgi pass. On the night of 28 November Peter left for Novgorod and gave the command to the Duke de Croÿ, a foreign field marshal who had held it a day. This morning, after prayers at Lagena, the Swedes march east along the Reval road and come out of the wood before the Russian lines."
+    facts:
+      - [Swedes, "about 10,500 (sv Wikipedia), of whom 8,430 with 37 guns the evening before by Ustrialov's count; 21 battalions of foot and 47 companies and squadrons of horse"]
+      - [Russians, "barely 24,000 foot and dismounted dragoons on the lines (Hallart), some 4,000 in the siege works and 5,000 levy horse; the General Staff's 33,000 counts those who reached Novgorod afterwards"]
+      - [Sun, "rose 08:29, sets 15:10 (local mean time)"]
+  - t: 1700-11-30T11:00
+    title: With God's help
+    view: { center: [28.1520, 59.3850], size_km: [4.5, 4] }
+    body:
+      - "The Swedes draw up on Hermansberg, a long low ridge running up to the centre of the Russian line, about a kilometre from the rampart. As soon as the king sees the town's tower and the lines he resolves to attack at once. Knut Leijonhufvud carries the field word round the army: \"Med Guds hjälp\", with God's help."
+      - "From the great battery in the central fort Croÿ sees first a few horsemen, then the infantry; three heavy guns fire the alarm, drums beat along the line and the colours are set on the parapet. The Swedish guns, 21 under Siöblad on a rise before the left and 16 under Appelman on Hermansberg, open fire at about eleven; the Russians answer \"but without effect\" (Sperling)."
+  - t: 1700-11-30T11:40
+    title: A thin line
+    view: { center: [28.1720, 59.3800], size_km: [5, 5] }
+    body:
+      - "Croÿ, who had ridden the whole line to the water, hurries back from the left wing at the sound of the guns. The army stands to arms on a rampart over a German mile long, \"only two or three men deep, with no second line nor reserve\", worn out by sleet and hunger (Hallart)."
+      - "Seeing so few Swedes, Croÿ takes them for the vanguard of a larger army behind the hill. Sheremetev, by the later accounts, urges leaving a blockade and leading the army out to fight in the open; the council refuses."
+  - t: 1700-11-30T13:00
+    title: Fascines
+    view: { center: [28.1520, 59.3850], size_km: [4.5, 4] }
+    body:
+      - "By one o'clock the Swedes have formed for the attack: the infantry in the centre in assault columns, the horse on the wings. The men gather fascines to throw into the ditch. Cossacks bring in a Swedish dragoon caught in the bushes, who tells Croÿ's staff the king has 16 regiments of foot; the Swedes seem to draw back, and the Russians learn too late that it was only to fetch fascines (Hallart)."
+      - "The plan is Rehnskiöld's. On the right, General Vellingk is to break in south of the central fort with the Guard at the head under Major General Posse. On the left, Rehnskiöld sends two columns under Major General Maidel at the high work north of the fort, and Colonel Stenbock farther north to cut the way to the bridge. The king rides with the left."
+  - t: 1700-11-30T14:00
+    title: Two rockets
+    view: { center: [28.1580, 59.3850], size_km: [4, 4] }
+    body:
+      - "At two o'clock two rockets go up. \"The weather, which had continued hitherto serene, was all of a sudden over-cast with a thick cloud, which discharged itself in a storm of hail and snow full in the face of the enemy\" (Adlerfeld). The wind is from the west, at the Swedes' backs; the Russians can see no more than twenty or thirty paces."
+      - "Under its cover the Swedish infantry goes forward \"in full order\" and falls on the centre of the Russian line in two places."
+  - t: 1700-11-30T14:12
+    title: Two Lord's Prayers
+    view: { center: [28.1660, 59.3870], size_km: [3, 3.6] }
+    body:
+      - "Fascines go into the ditch, nine feet wide and six deep, with water to a man's waist; the Swedes climb the rampart over the chevaux-de-frise. As they reach it \"it suddenly grew light again\", and \"in the time of two Lord's Prayers\" they drive the Russians out of the entrenchment (Hallart). Posse's Guard is in on the right long before the left wing."
+      - "The streltsy and Trubetskoy's regiments give way first. \"The Germans have betrayed us!\" runs through the Russian ranks, and men turn on their foreign officers. Major Korret of Gordon's regiment retakes a redoubt with twenty men and turns its guns on the Swedish flank, but is driven back."
+  - t: 1700-11-30T14:30
+    title: The horse flees
+    view: { center: [28.1900, 59.3640], size_km: [3, 2.6] }
+    body:
+      - "At the first news of the break-in, Sheremetev's 5,000 levy horse at the south end of the line take flight without fighting. By Peter's Journal and Hallart they swim the Narva 500 or 600 paces above the falls, where the river is very fast, and more than 1,000 drown. By Sheremetev's own reports they rode south along the bank and crossed by a bridge."
+      - "On the Russian left, Weide's division is thrown into confusion at one end, rallies with its back to the river, and beats off the Swedish right. Weide himself is gravely wounded, a bullet in the side."
+  - t: 1700-11-30T14:45
+    title: The bridge breaks
+    view: { center: [28.1650, 59.4000], size_km: [2.6, 2.2] }
+    body:
+      - "The Swedish left drives the Russian right along the entrenchment toward the river. Golovin's new regiments run for the floating bridge to Kamperholm, their only way back over the river, and it breaks under the crowd: many drown, men and baggage, and others try to get away in boats."
+      - "Vellingk, seeing the left doing better, turns his Guard north against the Russian right as well, while his other battalions go south against Weide. The king takes the left wing's dragoons outside the lines to catch those who try to get away, and rides in with his drabants to the river."
+  - t: 1700-11-30T15:05
+    title: The wagon fort
+    view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
+    body:
+      - "By the river the Preobrazhensky and Semyonovsky Guards hold. Among the huts and barracks of the right wing they make a fort of chevaux-de-frise and the wagons of the artillery park, and fire without stopping. The broken regiments crowd in behind them."
+      - "The sun sets at ten past three. The fight for the wagon fort goes on into the dusk."
+  - t: 1700-11-30T15:30
+    title: In the morass
+    view: { center: [28.1650, 59.3990], size_km: [1.6, 1.3] }
+    body:
+      - "Riding for the wagon fort with a handful of men, the king loses Knut Leijonhufvud and four drabants, shot beside him. Trying to cross a deep ditch he falls in with his stablemaster Axel Hård, the water to his neck; Hård calls in Finnish to two soldiers, who pull them out. The king has lost his sword and one boot (Sperling; Posse)."
+      - "Major General Ribbing has been shot dead with the cavalry reserve; Rehnskiöld, Maidel and Stenbock are wounded."
+  - t: 1700-11-30T16:00
+    title: Croÿ gives up his sword
+    view: { center: [28.1590, 59.4060], size_km: [2, 1.6] }
+    body:
+      - "Croÿ and Hallart cannot make the right wing stand: no officer can gather twenty men, there is not a drummer to beat the chamade, and the foreign officers fear their own soldiers more than the Swedes. Croÿ, Hallart, Langen and Colonel Blumberg of the Preobrazhensky ride out of the entrenchment along the Narva by a marshy path into the Swedes' rear, and give themselves up on parole to Colonel Stenbock (Hallart; Journal)."
+      - "Josias Cederhielm, with three or four men, takes Hallart's sword. Swedish witnesses put it toward evening, sv Wikipedia at five; the Journal tells it before the fighting at the wagon fort."
+  - t: 1700-11-30T16:50
+    title: Dark
+    view: { center: [28.1620, 59.3870], size_km: [4.5, 4.5] }
+    body:
+      - "Civil dusk ends at two minutes past four, and the fighting dies down in the dark. The Swedes stand in disorder between the lines: the Guard and the Dalecarlians fire on each other, Finns drunk on Russian brandy fire on their own until midnight (Hallart), and many of the wounded die of the hard frost in the night."
+      - "Two Russian bodies still stand: the right wing in its wagon fort by the bridge, and Weide's division, about 11,000 men, by Joala. Together they are more than the whole Swedish army."
+  - t: 1700-11-30T18:00
+    title: A parley
+    view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
+    body:
+      - "At six a Russian lieutenant-colonel comes out of the wagon fort to ask for terms. A Russian general goes to the king; the first terms are refused (Posse; Sperling)."
+  - t: 1700-11-30T20:00
+    title: Kozlovsky
+    view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
+    body:
+      - "Prince Dolgorukov, who has taken command in the wagon fort, sends Prince Kozlovsky to the Swedes; he is killed on the way. Major General Buturlin goes next. The waning moon rises at ten to eight."
+      - "The king tells Buturlin: \"Your artillery is already behind our backs\" (Journal)."
+  - t: 1700-11-30T21:00
+    title: Free passage
+    view: { center: [28.1660, 59.4010], size_km: [1.8, 1.5] }
+    body:
+      - "The terms: the Russian right wing may march off over the river with its arms, leaving the artillery. Hallart and Peter's Journal add its colours; Adlerfeld and other Swedish writers say the colours were given up. Dolgorukov, Prince Alexander of Imereti and General Golovin go to the king, and are kept."
+  - t: 1700-11-30T23:20
+    title: Posse at the bridge
+    view: { center: [28.1660, 59.4030], size_km: [1.6, 1.3] }
+    body:
+      - "Major General Posse takes over the Russian posts with two battalions of the Guard. At about eleven the Russians set to mending the bridge, broken in the evening. The Swedish wounded, sent toward the town, are fired on by Russian posts that have not heard of the agreement, and go in again unhindered once word reaches them (Sperling)."
+  - t: 1700-12-01T02:00
+    title: Weide's letter
+    view: { center: [28.1880, 59.3690], size_km: [2.4, 2] }
+    body:
+      - "Cut off by Joala, Weide hears from Buturlin of the right wing's terms and writes in his own hand to Vellingk: \"Separated from the army, we are ready to fight to the last drop of blood; but we can make a treaty, and if the terms are generous, I agree\" (Ustrialov). sv Wikipedia puts the letter at about two in the night; the Swedish witnesses at break of day."
+  - t: 1700-12-01T04:00
+    title: Over the bridge
+    view: { center: [28.1660, 59.4040], size_km: [1.6, 1.3] }
+    body:
+      - "The bridge is ready. The Preobrazhensky and Semyonovsky lead the right wing over it with their arms, Posse's Guard holding the bridgehead, and go off by Kamperholm toward the road home. Buturlin and the generals stay behind as prisoners."
+  - t: 1700-12-01T07:30
+    title: At discretion
+    view: { center: [28.1880, 59.3690], size_km: [2.4, 2] }
+    body:
+      - "As dawn breaks Weide's adjutant comes with a drum and a letter to submit at discretion. The king lets the division go home, but without its arms (Adlerfeld; Wrede)."
+  - t: 1700-12-01T08:30
+    title: Past the king
+    view: { center: [28.1700, 59.3850], size_km: [4.5, 4.5] }
+    body:
+      - "The sun rises. Weide's men file past the king bareheaded, without arms or colours, toward the bridge; the Swedish soldiers plunder them as they go. The Russians later held that the Swedes broke the terms by disarming them and keeping the generals; the Swedes, that only those in the wagon fort had been promised their arms."
+  - t: 1700-12-01T11:00
+    title: Into Narva
+    view: { center: [28.1900, 59.3820], size_km: [3.4, 2.8] }
+    body:
+      - "At about eleven Adjutant General Taube escorts the foreign generals into Narva to the house of the commandant, Colonel Henning Rudolf Horn, who has held the town through ten weeks of siege. The column of disarmed Russians is still passing at noon."
+      - "The Swedes have lost 667 killed and 1,247 wounded. The Russian losses are given from about 6,000 (Peter's Journal) to the 18,000 or 20,000 the Swedes claimed; ten generals and some 700 others are prisoners, and 145 guns, 28 mortars and 151 colours are taken. Charles turned the next year against Saxony; Peter rebuilt his army."
+    facts:
+      - [Swedish losses, "667 killed and 1,247 wounded (the General Staff, via Tacitus.nu); Sperling and the Swedish declaration say about 2,000 in all"]
+      - [Russian losses, "about 6,000 (Journal; Ustrialov) or at least 7,000 (Velikanov) to 18,000 (Swedish declaration); about 700 prisoners with ten generals; 145 guns, 28 mortars, 151 colours and 20 standards (Adlerfeld)"]
+
+weather:
+  text: "Serene in the morning after days of cold rain (Adlerfeld; Hallart: \"it had not snowed all day\"). At two o'clock a squall of hail and snow came up from the west at the Swedes' backs, so thick one could see only twenty or thirty paces, and cleared again as they reached the ditch. Hard frost in the night."
+  source: "research/notes/time-of-day.md 5"
+  wind: { from: 270, kmh: 30 }
+  sun:
+    - { t: 1700-11-30T13:40, amount: 1 }
+    - { t: 1700-11-30T13:58, amount: 0.1 }
+    - { t: 1700-11-30T14:10, amount: 0.1 }
+    - { t: 1700-11-30T14:16, amount: 0.8 }
+  haze:
+    - { t: 1700-11-30T13:50, amount: 0 }
+    - { t: 1700-11-30T14:01, amount: 0.95 }
+    - { t: 1700-11-30T14:10, amount: 0.9 }
+    - { t: 1700-11-30T14:17, amount: 0 }
+
+notes:
+  - "Dates are Gregorian: 30 November 1700 was 19 November by the Julian calendar the Russians used and 20 November by the Swedish calendar of 1700-1712. Times are local mean time; the sources kept sun time, about ten minutes ahead, less than their rounding (research/notes/time-of-day.md)."
+  - "The clock follows the eyewitnesses: the Swedes on Hermansberg at eleven (Wrede, Adlerfeld, Sperling; the Wikipedias say ten), the attack at two (five independent sources; Posse says one), the break-in within a quarter of an hour. The squall lasted only until the Swedes reached the ditch, by Hallart, the one Russian-side eyewitness; the later accounts have a blizzard through the whole battle."
+  - "The trace of the Russian line comes from the plan in Sytin's Military Encyclopaedia (1911), fitted to today's ground on six points to within about 250 m near the town and 400-600 m at its ends; the inner line is drawn at the distances Bespalov gives. Peter's Journal says the circumvallation was built only before Weide's and Trubetskoy's divisions; Ustrialov and Adlerfeld describe it whole, and it is drawn whole. Kamperholm, of which only islets are left, is drawn along them."
+  - "Where the two Swedish wings broke in is given differently: Rathshof, Vepsküla and Galdenhof are all named. The map follows the forces notes: the right wing south of the central fort against the streltsy and Trubetskoy's men, Maidel's columns north of it against Golovin's, and Stenbock farther north toward the bridge."
+  - "Russian strengths are the regiments' establishments less a tenth (research/notes/forces.md 8). Sheremetev's horse is drawn swimming the river above the falls as Peter's Journal and Hallart tell it; Sheremetev's own reports have it ride south to Syrensk."
+  - "The ground is estimated: the Estonian lidar terrain model smoothed over 40 m, with the reservoir and dams of 1955-56, the power station and its ash fields, railways, embankments, the main road, quarries and ponds left out and filled in from the ground round them; the Narva above the dam drawn as a 200 m band along its old bed. Today's Narva covers almost the whole battlefield, and nothing of the works of 1700 shows on the ground."
+
+sources:
+  - { title: "Karolinska krigares dagböcker, vol. 3 (1907): the diary of the Guard (Sperling) (Project Runeberg)", url: "https://runeberg.org/karolikrig/3/" }
+  - { title: "Karolinska krigares dagböcker, vol. 2 (1903): Visocki-Hochmuth's diary (Project Runeberg)", url: "https://runeberg.org/karolikrig/2/" }
+  - { title: "Karolinska krigares dagböcker, vol. 8 (1913): Josias Cederhielm's letters (Project Runeberg)", url: "https://runeberg.org/karolikrig/8/" }
+  - { title: "Knut Posse's letters, Historisk tidskrift 1882 (Project Runeberg)", url: "https://runeberg.org/ht/1882/" }
+  - { title: "Carl Cronstedt's letter from Narva, Handlingar rörande Skandinaviens historia XIX (1834) (Project Runeberg)", url: "https://runeberg.org/hrsh/19/" }
+  - { title: "Gustavus Adlerfeld, The Military History of Charles XII, vol. 1 (London 1740) (Internet Archive)", url: "https://archive.org/details/bim_eighteenth-century_the-military-history-of-_adlerfeld-gustavus_1740_1" }
+  - { title: "Gustavus Adlerfeld, The Genuine History of Charles XII (London 1742) (Internet Archive)", url: "https://archive.org/details/bim_eighteenth-century_the-genuine-history-of-c_adlerfeld-gustavus_1742" }
+  - { title: "Ludwig Nicolaus von Hallart's diary of the siege of Narva, ed. Bienemann (1894) (University of Tartu)", url: "https://dspace.ut.ee/bitstreams/109c965c-929b-491a-87e1-c48b249e53b5/download" }
+  - { title: "Peter the Great's Journal (Zhurnal ili podennaia zapiska), vol. 1 (1770) (Internet Archive)", url: "https://archive.org/details/zhurnalilipodennajazapiskablazhennyjaiv70" }
+  - { title: "N. G. Ustrialov, Istoriia tsarstvovaniia Petra Velikogo, vol. 4.1 (1863) (Internet Archive)", url: "https://archive.org/details/istorijatsarstvovanijapetravelikogot491" }
+  - { title: "Ustrialov, vol. 4.1, appendices (1863): Carl Wrede's letter of 24 November 1700 (Swedish calendar) (Internet Archive)", url: "https://archive.org/details/istorijatsarstvovanijapetravelikogot454" }
+  - { title: "D. P. Buturlin, Voennaia istoriia pokhodov rossiian v XVIII stoletii, vol. 1.1 (1820) (Internet Archive)", url: "https://archive.org/details/xviii-1.1-1820" }
+  - { title: "S. V. Chirkin, the battle of Narva 1700, RUDN Journal of Russian History (2022)", url: "https://journals.rudn.ru/russian-history/article/download/31793/21004" }
+  - { title: "V. Velikanov, the Russian and Swedish armies at Narva (Russian military history blog)", url: "https://rusmilhist.blogspot.com/" }
+  - { title: "The Great Northern War: Narva 1700 (Tacitus.nu)", url: "https://www.tacitus.nu/gnw/battles/narva.htm" }
+  - { title: "Plan of the siege of Narva in 1700, Sytin's Military Encyclopaedia (1911), via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0-%D1%81%D1%85%D0%B5%D0%BC%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%C2%BB_%28%D0%BF%D0%BB%D0%B0%D0%BD_%D0%BE%D1%81%D0%B0%D0%B4%D1%8B_%D0%9D%D0%B0%D1%80%D0%B2%D1%8B_%D0%B2_1700_%D0%B3%D0%BE%D0%B4%D1%83%29._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg" }
+  - { title: "Slaget vid Narva (Swedish Wikipedia)", url: "https://sv.wikipedia.org/wiki/Slaget_vid_Narva" }
+  - { title: "Битва при Нарве (Russian Wikipedia)", url: "https://ru.wikipedia.org/wiki/Битва_при_Нарве" }
+  - { title: "Narva lahing (1700) (Estonian Wikipedia)", url: "https://et.wikipedia.org/wiki/Narva_lahing_(1700)" }
+  - { title: "Battle of Narva (1700) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)" }
+  - { title: "Lidar terrain model DTM-1, Maa- ja Ruumiamet (Estonian Land and Spatial Development Board)", url: "https://geoportaal.maaamet.ee/" }
+  - { title: "GEDTM30 v1.2, global bare-earth terrain model (OpenLandMap, CC BY 4.0)", url: "https://doi.org/10.5281/zenodo.15689805" }
+  - { title: "OpenStreetMap (ODbL)", url: "https://www.openstreetmap.org/" }

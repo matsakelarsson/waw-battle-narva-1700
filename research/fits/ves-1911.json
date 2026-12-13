@@ -1,0 +1,79 @@
+{
+ "image": "ves-1911.jpg",
+ "source": "\"План осады Нарвы в 1700 году\", plate to the article \"Нарва\" in Военная энциклопедия (Sytin, St Petersburg 1911-15); Wikimedia Commons, public domain. 3709 x 3374 px (full size).",
+ "note": "North is to the left (the arrow at the top), the river along the top; a 19th-century topographic base (hachures, woods, the town as rebuilt) with the works of 1700 drawn on it. A coarse halftone: points are worth 20-40 px (about 40-80 m). Control points are the castle, Ivangorod, the middle of the bastioned town, the island upstream of Kamperholm (Väikesaar today), Kamperholm itself (its old side channel in the lidar model) and the label of Vepsküla.",
+ "control": [
+  {
+   "name": "Narva castle (Hermann castle), middle",
+   "px": [
+    1985,
+    1440
+   ],
+   "lonlat": [
+    28.20168,
+    59.37575
+   ],
+   "ref": "OSM relation 5434281 (Hermann Castle), centre of its outline"
+  },
+  {
+   "name": "Ivangorod fortress, middle",
+   "px": [
+    2040,
+    1240
+   ],
+   "lonlat": [
+    28.20729,
+    59.37469
+   ],
+   "ref": "OSM relation 1243635 (Ivangorod Fortress), centre of its outline"
+  },
+  {
+   "name": "Narva, middle of the bastioned town",
+   "px": [
+    1765,
+    1470
+   ],
+   "lonlat": [
+    28.1991,
+    59.3785
+   ],
+   "ref": "mean of the bastions Victoria (OSM way 365521795), Gloria (42216628), Triumph (64320353), Fortuna (365508481) and the castle"
+  },
+  {
+   "name": "island upstream of Kamperholm (Väikesaar today)",
+   "px": [
+    735,
+    1700
+   ],
+   "lonlat": [
+    28.18895,
+    59.39916
+   ],
+   "ref": "OSM way 45478248 (Väikesaar), centre"
+  },
+  {
+   "name": "Kamperholm, middle of the island",
+   "px": [
+    400,
+    1960
+   ],
+   "lonlat": [
+    28.165,
+    59.4085
+   ],
+   "ref": "OSM way 45478269 (a small island at the south end of the old island against the right bank, whose silted side channel the lidar model shows, 59.408-59.423 N); opposite the Preobrazhensky and Semyonovsky monument of 1900 (OSM node 1089229639), where those regiments stood 'opposite the island of Kamperholm' (Ustrialov 1863, IV.1 p. 18): worth 200 m"
+  },
+  {
+   "name": "Vepsküla (label and village sign)",
+   "px": [
+    160,
+    2470
+   ],
+   "lonlat": [
+    28.14306,
+    59.415
+   ],
+   "ref": "et Wikipedia 'Vepsküla' coordinates (59.415 N, 28.143056 E), a place name: worth 300 m"
+  }
+ ]
+}
